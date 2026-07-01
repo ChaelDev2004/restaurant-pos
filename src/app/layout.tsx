@@ -386,13 +386,13 @@ export default function RootLayout({
                     <Link href="/" className="flex items-center gap-2 text-lg font-bold text-gray-800 dark:text-white hover:text-gray-600 dark:hover:text-gray-300 transition-colors truncate">
                       <img
                         src="https://cdn.corenexis.com/f/qRPm0OnXnzX.png"
-                        alt="Blanc Blanc Cafe"
+                        alt="Blanc  Cafe"
                         className="object-contain"
                         style={{ width: '32px', height: '32px' }}
                       />
                       <div className="flex flex-col leading-tight">
                         <span className="text-sm font-bold" style={{ fontFamily: 'var(--font-playfair)' }}>
-                          Blanc Blanc
+                          Blanc 
                         </span>
                         <span className="text-[8px] text-gray-500 dark:text-gray-400 tracking-widest uppercase font-medium">
                           Cafe

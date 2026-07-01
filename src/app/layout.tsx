@@ -90,7 +90,7 @@ export default function RootLayout({
           
           // Force a re-render of the sidebar by updating a state
           // This ensures the nav items update immediately
-          setUser(prev => ({ ...prev, _updated: Date.now() }))
+          setUser((prev: any) => ({ ...prev, _updated: Date.now() }))
           
         } else if (event === 'SIGNED_OUT') {
           setUser(null)
@@ -186,7 +186,7 @@ export default function RootLayout({
     setShowAuthModal(false)
     toast.success('Welcome!')
     // Force sidebar update
-    setUser(prev => ({ ...prev, _updated: Date.now() }))
+    setUser((prev: any) => ({ ...prev, _updated: Date.now() }))
   }
 
   // Search function
